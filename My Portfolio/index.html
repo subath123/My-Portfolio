@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subath edirisinghe | Full-Stack Developer & UI/UX Designer</title>
+  <meta name="description" content="Professional portfolio of Subath Edirisinghe, a Full-Stack Developer and UI/UX Designer specializing in building beautiful, modern, and high-performance web applications.">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Subath Edirisinghe | Full-Stack Developer & UI/UX Designer">
+  <meta property="og:description" content="Explore my work, skills, and professional experience in web development and design.">
+  <meta property="og:image" content="assets/portfolio-preview.jpg">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Custom Background Gradients -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  
+  <!-- Header / Navigation -->
+  <header id="header" class="header">
+    <div class="container nav-container">
+      <a href="#hero" class="logo">
+        <span class="logo-accent">&lt;</span>Subath<span class="logo-accent">.</span>Dev<span class="logo-accent">/&gt;</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
+          <i data-lucide="moon" class="theme-icon moon-icon"></i>
+          <i data-lucide="sun" class="theme-icon sun-icon"></i>
+        </button>
+        
+        <!-- Mobile Menu Toggle -->
+        <button id="menu-toggle" class="menu-toggle-btn" aria-label="Toggle navigation menu">
+          <i data-lucide="menu" class="menu-icon-open"></i>
+          <i data-lucide="x" class="menu-icon-close"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="hero-tagline">Welcome to my space</span>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Subath Edirisinghe</span>
+          </h1>
+          <h2 class="hero-subtitle">
+            I build <span id="typing-text" class="typing-text"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-description">
+            A passionate software engineer and UI/UX designer. I create performant, user-centric web applications that combine modern aesthetic design with clean, scalable code.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Hero Visual Element -->
+        <div class="hero-visual">
+          <div class="visual-card-wrapper">
+            <div class="visual-card main-card">
+              <div class="card-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="file-name">index.js</span>
+              </div>
+              <div class="card-body">
+                <pre><code><span class="keyword">const</span> developer = {
+  name: <span class="string">'Subath Edirisinghe'</span>,
+  skills: [<span class="string">'React'</span>, <span class="string">'Node.js'</span>, <span class="string">'CSS3'</span>],
+  passion: <span class="string">'Building stunning UIs'</span>,
+  coffeeConvertedToCode: <span class="number">Infinity</span>
+};
+
+<span class="comment">// Let's build something awesome!</span>
+developer.createExperience();</code></pre>
+              </div>
+            </div>
+            <div class="visual-card floating-card-1">
+              <i data-lucide="sparkles" class="floating-icon violet"></i>
+              <div class="floating-text">
+                <div class="title">Creative UI</div>
+                <div class="subtitle">Pixel Perfect Designs</div>
+              </div>
+            </div>
+            <div class="visual-card floating-card-2">
+              <i data-lucide="code-2" class="floating-icon cyan"></i>
+              <div class="floating-text">
+                <div class="title">Clean Code</div>
+                <div class="subtitle">Fast & Maintainable</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">My Journey & Purpose</h2>
+          <div class="section-underline"></div>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-img-container">
+            <div class="image-border-glow"></div>
+            <!-- Generate a sleek abstract developer graphic here -->
+            <img src="assets/avatar.png" alt="Subath Edirisinghe Profile" class="about-image" id="profile-img">
+          </div>
+          
+          <div class="about-info">
+            <h3 class="about-subtitle">Crafting digital experiences with precision</h3>
+            <p class="about-text">
+              I have been developing software for over 5 years. My journey started out of curiosity for styling layouts, which quickly grew into a obsession with full-stack systems engineering. I bridge the gap between design and engineering, ensuring interfaces look premium while running at optimal performance.
+            </p>
+            <p class="about-text">
+              I believe in clean architectures, accessible user interfaces, and modular component design. When I'm not coding, I'm researching design systems, writing technical blogs, or contributing to open-source libraries.
+            </p>
+            
+            <!-- Metrics Grid -->
+            <div class="metrics-grid">
+              <div class="metric-card">
+                <div class="metric-num gradient-text">5+</div>
+                <div class="metric-label">Years Experience</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-num gradient-text">50+</div>
+                <div class="metric-label">Completed Projects</div>
+              </div>
+              <div class="metric-card">
+                <div class="metric-num gradient-text">20+</div>
+                <div class="metric-label">Happy Clients</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section section-padding scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Expertise</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Frontend Card -->
+          <div class="skill-category-card">
+            <div class="card-icon-wrapper violet">
+              <i data-lucide="layout"></i>
+            </div>
+            <h3 class="skill-category-title">Frontend Architecture</h3>
+            <p class="skill-category-desc">Crafting responsive, high-fidelity user interfaces and client-side systems.</p>
+            <div class="skills-list">
+              <div class="skill-item">
+                <span class="skill-name">HTML5 / CSS3 / ES6+</span>
+                <span class="skill-percent">95%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 95%"></div></div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">React / Next.js</span>
+                <span class="skill-percent">90%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 90%"></div></div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">TypeScript</span>
+                <span class="skill-percent">85%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 85%"></div></div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">TailwindCSS / SCSS</span>
+                <span class="skill-percent">92%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 92%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend Card -->
+          <div class="skill-category-card">
+            <div class="card-icon-wrapper cyan">
+              <i data-lucide="database"></i>
+            </div>
+            <h3 class="skill-category-title">Backend & Infrastructure</h3>
+            <p class="skill-category-desc">Designing scalable APIs, database schemas, and cloud deployments.</p>
+            <div class="skills-list">
+              <div class="skill-item">
+                <span class="skill-name">Node.js / Express</span>
+                <span class="skill-percent">88%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 88%"></div></div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">PostgreSQL / MongoDB</span>
+                <span class="skill-percent">82%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 82%"></div></div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">RESTful & GraphQL APIs</span>
+                <span class="skill-percent">90%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 90%"></div></div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Docker / AWS / Vercel</span>
+                <span class="skill-percent">75%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 75%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Creative / Tools Card -->
+          <div class="skill-category-card">
+            <div class="card-icon-wrapper blue">
+              <i data-lucide="settings"></i>
+            </div>
+            <h3 class="skill-category-title">UI/UX & Engineering Tools</h3>
+            <p class="skill-category-desc">Utilizing industry-standard tooling to optimize workflow and collaboration.</p>
+            <div class="skills-list">
+              <div class="skill-item">
+                <span class="skill-name">Figma (UI/UX Design)</span>
+                <span class="skill-percent">90%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 90%"></div></div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Git & Github Workflows</span>
+                <span class="skill-percent">95%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 95%"></div></div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Webpack / Vite (Bundlers)</span>
+                <span class="skill-percent">88%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 88%"></div></div>
+              </div>
+              <div class="skill-item">
+                <span class="skill-name">Testing (Jest / Cypress)</span>
+                <span class="skill-percent">80%</span>
+                <div class="skill-progress-bg"><div class="skill-progress-bar" style="width: 80%"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">My Work</span>
+          <h2 class="section-title">Selected Projects</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+          <button class="filter-btn" data-filter="design">UI Design</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card" data-category="fullstack">
+            <div class="project-img-wrapper">
+              <img src="assets/project1.png" alt="SaaS Dashboard Project" class="project-image">
+              <div class="project-hover-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link-icon" aria-label="View Source"><i data-lucide="github"></i></a>
+                  <a href="#" class="project-link-icon" aria-label="Live Demo"><i data-lucide="external-link"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">Full-Stack Application</span>
+              <h3 class="project-card-title">Apex Analytics Platform</h3>
+              <p class="project-description">A real-time marketing and business intelligence dashboard containing charts, analytics, database synchronization, and user authorization management systems.</p>
+              <div class="project-tags">
+                <span class="tag">Next.js</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Chart.js</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card" data-category="frontend">
+            <div class="project-img-wrapper">
+              <img src="assets/project2.png" alt="Creative Agency Portfolio" class="project-image">
+              <div class="project-hover-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link-icon" aria-label="View Source"><i data-lucide="github"></i></a>
+                  <a href="#" class="project-link-icon" aria-label="Live Demo"><i data-lucide="external-link"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">Frontend Architecture</span>
+              <h3 class="project-card-title">Ethereal Creative Agency</h3>
+              <p class="project-description">An immersive website designed for a creative agency. Includes intensive smooth scrolling, canvas webgl particles, and responsive custom grid layouts.</p>
+              <div class="project-tags">
+                <span class="tag">Vite</span>
+                <span class="tag">GSAP</span>
+                <span class="tag">HTML5 Canvas</span>
+                <span class="tag">CSS variables</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card" data-category="design">
+            <div class="project-img-wrapper">
+              <img src="assets/project3.png" alt="Mobile Banking UI Design" class="project-image">
+              <div class="project-hover-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link-icon" aria-label="View Figma Prototype"><i data-lucide="figma"></i></a>
+                  <a href="#" class="project-link-icon" aria-label="Live Mockup"><i data-lucide="external-link"></i></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-cat">UI/UX Design</span>
+              <h3 class="project-card-title">Nova Mobile Wallet</h3>
+              <p class="project-description">Modern mobile banking interface featuring glowing interactive cards, clean typography, unified icons, and intuitive micro-interactions for transfer workflows.</p>
+              <div class="project-tags">
+                <span class="tag">Figma</span>
+                <span class="tag">UI/UX Design</span>
+                <span class="tag">Prototype</span>
+                <span class="tag">Design System</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section section-padding scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Career History</span>
+          <h2 class="section-title">My Journey Timeline</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Timeline Line -->
+          <div class="timeline-line"></div>
+
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2024 - Present</div>
+            <div class="timeline-content">
+              <span class="job-title">Senior Frontend Engineer</span>
+              <span class="company">TechVibe Solutions</span>
+              <p class="job-desc">
+                Leading a team of 4 frontend developers. Architected a SaaS dashboard that improved application rendering speeds by 30%. Created reusable design libraries and integrated REST/GraphQL APIs.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2021 - 2024</div>
+            <div class="timeline-content">
+              <span class="job-title">Full-Stack Web Developer</span>
+              <span class="company">Quantum Studios</span>
+              <p class="job-desc">
+                Built and launched full-scale e-commerce stores, custom content management networks, and secure backoffice portals. Designed MongoDB databases and optimized search ranking indices.
+              </p>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-date">2019 - 2021</div>
+            <div class="timeline-content">
+              <span class="job-title">Junior Developer & UI Designer</span>
+              <span class="company">LaunchPad Media</span>
+              <p class="job-desc">
+                Implemented responsive website layouts based on Figma wireframes. Handled DOM interactions, cross-browser CSS fixes, and set up continuous integration deployment routines.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding scroll-reveal">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Create Together</h2>
+          <div class="section-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Info Details -->
+          <div class="contact-info-panel">
+            <h3 class="contact-info-title">Let's talk about your next project</h3>
+            <p class="contact-info-text">
+              I am open to new full-time opportunities, consulting contracts, or casual collaborative coding sessions. Drop a message, and I'll get back to you within 24 hours.
+            </p>
+            
+            <div class="info-items-list">
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="mail"></i></div>
+                <div class="info-text">
+                  <span class="info-label">Email Me</span>
+                  <a href="mailto:alex.carter.dev@example.com" class="info-val">alex.carter.dev@example.com</a>
+                </div>
+              </div>
+              
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                <div class="info-text">
+                  <span class="info-label">Location</span>
+                  <span class="info-val">San Francisco, California</span>
+                </div>
+              </div>
+              
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="phone"></i></div>
+                <div class="info-text">
+                  <span class="info-label">Call Me</span>
+                  <a href="tel:+15550199201" class="info-val">+1 (555) 019-9201</a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="social-links-row">
+              <a href="#" class="social-btn" aria-label="GitHub"><i data-lucide="github"></i></a>
+              <a href="#" class="social-btn" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+              <a href="#" class="social-btn" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+              <a href="#" class="social-btn" aria-label="Dribbble"><i data-lucide="dribbble"></i></a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-panel">
+            <form id="contact-form" class="contact-form">
+              <!-- Web3Forms Access Key (Get a free key at web3forms.com) -->
+              <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <input type="text" id="name" name="name" required placeholder=" " class="form-input">
+                  <label for="name" class="form-label">Full Name</label>
+                </div>
+                <div class="form-group">
+                  <input type="email" id="email" name="email" required placeholder=" " class="form-input">
+                  <label for="email" class="form-label">Email Address</label>
+                </div>
+              </div>
+              <div class="form-group">
+                <input type="text" id="subject" name="subject" required placeholder=" " class="form-input">
+                <label for="subject" class="form-label">Subject</label>
+              </div>
+              <div class="form-group">
+                <textarea id="message" name="message" required placeholder=" " class="form-input form-textarea"></textarea>
+                <label for="message" class="form-label">Your Message</label>
+              </div>
+              
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span>Send Message</span>
+                <i data-lucide="send"></i>
+              </button>
+              
+              <div id="form-feedback" class="form-feedback"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="copyright">&copy; 2026 Alex Carter. All rights reserved.</p>
+      <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i data-lucide="arrow-up"></i>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Main Script -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
